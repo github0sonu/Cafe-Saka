@@ -1,6 +1,8 @@
 {
-  "name": "Cafe Saka",
+  "name": "Cafe Saka Delhi",
   "description": "Specialty coffee, jowar-crust artisan pizzas, and weekend creative workshops opposite Deer Park in Safdarjung Enclave, New Delhi.",
   "requestFramePermissions": [],
-  "majorCapabilities": []
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
 }
